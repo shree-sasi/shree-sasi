@@ -2,7 +2,6 @@
 Electrical Engineering student at Iowa State University.
 
 ## Tech Stack:
-**Languages:**
-Python, C++, Java, JavaScript, SQL, MATLAB, C#
+**Languages:** Python, C++, C, Java, JavaScript, SQL, MATLAB
 
-**Hardware:** Arduino, ESP32, Raspberry Pi, Motor Control, CAD (TinkerCAD, Fusion 360, SolidWorks)
+**Hardware:** Arduino, ESP32, Raspberry Pi, CAD, PCD Design
