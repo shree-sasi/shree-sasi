@@ -1,28 +1,6 @@
-# Shree Sasi
 
-Frontend or full-stack engineer.
+# 💻 Tech Stack:
+![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white) ![Raspberry Pi](https://img.shields.io/badge/-Raspberry_Pi-C51A4A?style=for-the-badge&logo=Raspberry-Pi)
 
-<a href="https://github.com/shree-sasi">GitHub</a>
 
-## Now
-
-Right now I'm working on **[combat-robot](https://github.com/shree-sasi/combat-robot)**.
-
-## Selected work
-
-<table>
-<thead><tr><th align="left">Project</th><th align="left">What it does</th><th align="left">Stack</th><th align="right">Stars</th></tr></thead>
-<tbody>
-<tr><td align="left"><a href="https://github.com/shree-sasi/arduino-security-alarm">arduino-security-alarm</a></td><td align="left">An Arduino Uno-based security alarm system featuring LCD status display, LED indicators, pushbutton input, and IR remote control</td><td align="left">C++</td><td align="right">0</td></tr>
-<tr><td align="left"><a href="https://github.com/shree-sasi/temperature-controlled-fan">temperature-controlled-fan</a></td><td align="left">No description yet.</td><td align="left">—</td><td align="right">0</td></tr>
-<tr><td align="left"><a href="https://github.com/shree-sasi/combat-robot">combat-robot</a></td><td align="left">No description yet.</td><td align="left">—</td><td align="right">0</td></tr>
-</tbody>
-</table>
-
-## Stack
-
-CSS, HTML, JavaScript, PHP, C++, Python.
-
----
-
-<sub>5 public repositories · 0 stars · 22 contributions in the last year · Case File by <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub>
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
