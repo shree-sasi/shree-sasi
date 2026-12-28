@@ -1,33 +1,28 @@
-<p>
-  <a href="https://github.com/shree-sasi">
-    <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-hero?username=shree-sasi&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F147463681%3Fv%3D4&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-hero?username=shree-sasi&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F147463681%3Fv%3D4&amp;mode=light" alt="shree-sasi — Architectural Blueprint CAD" width="100%"></picture>
-  </a>
-</p>
+# Shree Sasi
 
-<p>
-  <a href="https://github.com/shree-sasi"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=shree-sasi&amp;skin=blueprint-cad&amp;k=github&amp;i=0&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=shree-sasi&amp;skin=blueprint-cad&amp;k=github&amp;i=0&amp;mode=light" alt="@shree-sasi" height="32"></picture></a>
-  <a href="https://github.com/shree-sasi/arduino-security-alarm"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=shree-sasi&amp;skin=blueprint-cad&amp;k=flagship&amp;i=1&amp;r=arduino-security-alarm&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=shree-sasi&amp;skin=blueprint-cad&amp;k=flagship&amp;i=1&amp;r=arduino-security-alarm&amp;mode=light" alt="arduino-security-alarm" height="32"></picture></a>
-  <a href="https://github.com/shree-sasi?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=shree-sasi&amp;skin=blueprint-cad&amp;k=repos&amp;i=2&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=shree-sasi&amp;skin=blueprint-cad&amp;k=repos&amp;i=2&amp;mode=light" alt="Repositories" height="32"></picture></a>
-</p>
+Frontend or full-stack engineer.
 
-<p>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-head?username=shree-sasi&amp;skin=blueprint-cad&amp;n=1&amp;c=4&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-head?username=shree-sasi&amp;skin=blueprint-cad&amp;n=1&amp;c=4&amp;mode=light" alt="Selected Repositories" width="100%"></picture>
-</p>
+<a href="https://github.com/shree-sasi">GitHub</a>
 
-<p>
-  <a href="https://github.com/shree-sasi/arduino-security-alarm"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=shree-sasi&amp;skin=blueprint-cad&amp;i=0&amp;r=arduino-security-alarm&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=shree-sasi&amp;skin=blueprint-cad&amp;i=0&amp;r=arduino-security-alarm&amp;mode=light" alt="arduino-security-alarm" width="49%"></picture></a>&nbsp;<a href="https://github.com/shree-sasi/temperature-controlled-fan"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=shree-sasi&amp;skin=blueprint-cad&amp;i=1&amp;r=temperature-controlled-fan&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=shree-sasi&amp;skin=blueprint-cad&amp;i=1&amp;r=temperature-controlled-fan&amp;mode=light" alt="temperature-controlled-fan" width="49%"></picture></a>
-</p>
+## Now
 
-<p>
-  <a href="https://github.com/shree-sasi/combat-robot"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=shree-sasi&amp;skin=blueprint-cad&amp;i=2&amp;r=combat-robot&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=shree-sasi&amp;skin=blueprint-cad&amp;i=2&amp;r=combat-robot&amp;mode=light" alt="combat-robot" width="49%"></picture></a>&nbsp;<a href="https://github.com/shree-sasi/wrekease"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=shree-sasi&amp;skin=blueprint-cad&amp;i=3&amp;r=wrekease&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=shree-sasi&amp;skin=blueprint-cad&amp;i=3&amp;r=wrekease&amp;mode=light" alt="wrekease" width="49%"></picture></a>
-</p>
+Right now I'm working on **[combat-robot](https://github.com/shree-sasi/combat-robot)**.
 
-<p>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-head?username=shree-sasi&amp;skin=blueprint-cad&amp;n=2&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-head?username=shree-sasi&amp;skin=blueprint-cad&amp;n=2&amp;mode=light" alt="Contribution Activity" width="100%"></picture>
-</p>
+## Selected work
 
-<p>
-  <a href="https://github.com/shree-sasi"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-activity?username=shree-sasi&amp;skin=blueprint-cad&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-activity?username=shree-sasi&amp;skin=blueprint-cad&amp;mode=light" alt="shree-sasi's contribution space shooter" width="100%"></picture></a>
-</p>
+<table>
+<thead><tr><th align="left">Project</th><th align="left">What it does</th><th align="left">Stack</th><th align="right">Stars</th></tr></thead>
+<tbody>
+<tr><td align="left"><a href="https://github.com/shree-sasi/arduino-security-alarm">arduino-security-alarm</a></td><td align="left">An Arduino Uno-based security alarm system featuring LCD status display, LED indicators, pushbutton input, and IR remote control</td><td align="left">C++</td><td align="right">0</td></tr>
+<tr><td align="left"><a href="https://github.com/shree-sasi/temperature-controlled-fan">temperature-controlled-fan</a></td><td align="left">No description yet.</td><td align="left">—</td><td align="right">0</td></tr>
+<tr><td align="left"><a href="https://github.com/shree-sasi/combat-robot">combat-robot</a></td><td align="left">No description yet.</td><td align="left">—</td><td align="right">0</td></tr>
+</tbody>
+</table>
 
-<sub>Architectural Blueprint CAD skin · made with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub>
+## Stack
+
+CSS, HTML, JavaScript, PHP, C++, Python.
+
+---
+
+<sub>5 public repositories · 0 stars · 22 contributions in the last year · Case File by <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub>
