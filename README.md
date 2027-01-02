@@ -1,4 +1,4 @@
-# Hey, I am Shree!
+# Hey, I am Pragati Shree!
 Electrical Engineering student at Iowa State University.
 
 ## Tech Stack:
